@@ -23,10 +23,10 @@ Simplified machinery rentals, transportation coordination, and logistics managem
 - React.js
 - Lucide Icons
 - Recharts (for data visualization)
-- Vanilla CSS
+- CSS
 
 ## ⚙️ Backend
-- Java 17
+- Java 
 - Spring Boot 3.x
 - Spring Security (JWT Authentication)
 - Spring Data JPA
